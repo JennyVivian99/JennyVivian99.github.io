@@ -3,7 +3,7 @@ title: "Monthly update: December 2026"
 collection: integratedforestrestoration
 layout: single
 permalink: /integratedforestrestoration/202610monthlyupdate
-excerpt: "This is the time of the year that feels like a wrap-up of..."
+excerpt: "This is the time of the year that feels like a wrap-up..."
 ---
 # 🌵🌳Monthly update: December 2026 🌊☁️
 This is the time of the year that feels like a wrap-up of what occurred in the past 11 months. But is it? Like many concepts we study, the time division in years, months, days and hours is "just" one of the many ways we can "see" the dimension of time.
