@@ -72,10 +72,8 @@ Grants and awards
 * Scholarship of merit, 2nd place, year 2018-2019, from Ca’ Foscari University of Venice (1000 EU) (March 2020)
 
 Conferences
-======
-* UNESCO Chair on Sustainable Management of Conservation Areas (Online, October 2026): presentation “How is 
-_Acacia mangium_ affecting forest restoration in the Philippines, Jenny?”                                                                                                      
-* European conference on ecological restoration (SERE2025; Brest, August 2026): presentation of part of my PhD and side-project results, entitled "Assessment of forest restoration projects: efficiency of cutting-edge techniques and comprehensive analysis" and "Optimized spatial planning in forest restoration via quantum algorithms: a proof of concept for viable plans"
+======                                                                                         
+* European conference on ecological restoration (SERE2026; Brest, August 2026): presentation of part of my PhD and side-project results, entitled "Assessment of forest restoration projects: efficiency of cutting-edge techniques and comprehensive analysis" and "Optimized spatial planning in forest restoration via quantum algorithms: a proof of concept for viable plans"
 * Forestry Australia Conference (Adelaide, October 2025): presentation of part of my project results, entitled "Trajectories of forest ecosystem recovery with _Acacia mangium_ in the Philippines: what made it a successful story"
 * World conference on ecological restoration (SER2025; Denver, September 2025): presentation of part of my project results, entitled "Can _Acacia mangium_ plantations develop properties of remnant forests? ​A Machine Learning perspective"
 * International Conference on Conservation Biology (ICCB; Brisbane, June 2025): presentation of part of my project results, entitled "Recovery of tree communities and above-ground carbon stock in _Acacia mangium_ reforestation sites​" 
@@ -87,12 +85,13 @@ _Acacia mangium_ affecting forest restoration in the Philippines, Jenny?”
 
 Other presentations
 =======
-* UNESCO Chair on Sustainable Management of Conservation Areas: presentation [“How is
-Acacia mangium affecting forest restoration in the Philippines, Jenny?”](https://lnkd.in/p/dgVt3m9q)
-* Forest Research Institute of the University of the Sunshine Coast (Queensland, Australia), presentation of "Can Acacia mangium plantations develop properties of remnant forests? A Machine Learning perspective​" (FRI Showcase, October 2025)
-* Cawthron Institute (Nelson, New Zealand)  presentation of my PhD research and early results (December 2024)
+* Ecological Society Conference (ESA, Brisbane; December 2026): presentation by Christina Birnbaum, PhD of "Future priorities to support the sustainability of Australia's plant-soil ecosystems: a horizon scan" in which I contributed as co-author.
+* UNESCO Chair on Sustainable Management of Conservation Areas (Online, October 2026): presentation [“How is
+Acacia mangium affecting forest restoration in the Philippines, Jenny?”](https://lnkd.in/p/dgVt3m9q) (visible [here](https://youtu.be/m-i_KVKlR4g))
+* Forest Research Institute of the University of the Sunshine Coast (Queensland, Australia, FRI Showcase, October 2025), presentation of "Can Acacia mangium plantations develop properties of remnant forests? A Machine Learning perspective​"
+* Cawthron Institute (Nelson, New Zealand, December 2024) presentation of my PhD research and early results
 * University of Auckland (Auckland, New Zealand), presentation of my PhD research and early results to the Ecology and Evolutionary Biology group at the School of Biological Sciences (November 2024)
-* Forest Research Institute of the University of the Sunshine Coast (Queensland, Australia), presentation of “Sustainability: what can we do?”. The presentation was focused on the basics of sustainability and actions to improve this concept in our lives (Lunch and Learn event, October 2024)
+* Forest Research Institute of the University of the Sunshine Coast (Queensland, Australia, Lunch and Learn event, October 2024), presentation of “Sustainability: what can we do?”. The presentation was focused on the basics of sustainability and actions to improve this concept in our lives
 
 Memberships
 ====
