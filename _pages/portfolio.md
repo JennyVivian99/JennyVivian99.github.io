@@ -14,7 +14,7 @@ author_profile: true
 - Recognition of gaps and future opportunities for future studies on soil fungi and bacteria (which was presented at [ESA2026](https://esa2026.org.au/))
 - [Logging legacies in the North Queensland](https://www.unisc.edu.au/research/forest-research-institute/research-projects/the-56-year-experiment) tropical forest
 
-**PhD research (2023-2026)** 
+**PhD research (2023-2026)**                                                                                                                                                        
 Evaluate the extent to which minimally managed plantations of _Acacia mangium_ and their 
 subsequent colonization by native vegetation have similar microbial communities, above-ground 
 biomass, and soil fertility compared to remnant forests and _Imperata cylindrica_ grasslands within the 
