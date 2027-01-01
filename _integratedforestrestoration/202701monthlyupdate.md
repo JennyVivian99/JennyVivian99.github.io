@@ -22,7 +22,7 @@ Restoration Ecology" by Palmier et al. (2008) (https://doi.org/10.1046/j.1526-10
 fact or fancy?" by Grelle et al. (2026) (https://doi.org/10.1111/rec.70516)
 
 ## 📽Webinars 💻
-"How is Acacia mangium impacting forest restoration in the Philippines, Jenny?" by Dr. Jenny Vivian (link to video here)
+"How is Acacia mangium impacting forest restoration in the Philippines, Jenny?" by Dr. Jenny Vivian ([link to video here](https://www.youtube.com/watch?v=m-i_KVKlR4g&list=PL7Of__ykSv9RyqfWZx8fKrQBUNNPqWXRI&index=30&t=287s))
                                                                                                     
 Best regards,                                                 
 Jenny Vivian
